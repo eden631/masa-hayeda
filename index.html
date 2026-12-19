@@ -45,6 +45,14 @@ body{background:radial-gradient(ellipse at 12% 5%,#fff1d7 0,transparent 40%),rad
 .badge-card>span.illustration{margin:0 auto 9px;--object-size:85px}.strip .medal{background:#fff;flex:none}.strip .medal .illustration{--object-size:53px}.end .trophy .illustration{--object-size:110px}
 @media(max-width:600px){.hero-text{padding:24px 21px}.world-info{padding:15px}.game-copy{padding:13px 12px 15px}.game-tile h3{font-size:17px}.game-tile p{font-size:12px}.play-wrap>.pagehead{padding:8px 9px;gap:7px}.play-wrap .pagehead .play-title{gap:8px}.play-mini{width:85px}.play-wrap .pagehead h1{font-size:20px}.play-wrap .back{font-size:12px;white-space:nowrap;padding:9px 10px}.answers{gap:6px}.answer .label{font-size:18px}.answer .illustration{--object-size:clamp(67px,23vw,106px)}.target .illustration{--object-size:120px}.objects{gap:4px;padding:8px}.shape-block{width:64px;height:64px}.shape-block.rectangle{width:80px;height:45px}.color-paint{width:65px;height:65px}.basket-counter{padding:5px 3px 10px;min-height:90px}}
 
+
+.world-banner .world-art{width:min(40%,420px);max-height:236px;aspect-ratio:16/9}
+.stimulus:has(.target){gap:14px;align-items:center;justify-content:center}
+.target{flex-direction:row;gap:12px;padding:8px 16px}
+.target .illustration{--object-size:clamp(104px,16vw,134px)}
+.target-sound{margin:0!important;flex:none}
+.target .word{font-size:27px}
+@media(max-width:600px){.world-banner .world-art{width:100%;max-height:none;aspect-ratio:16/9}.target{padding:8px 12px}.target .illustration{--object-size:104px}.target .word{font-size:25px}.stimulus:has(.target){gap:9px}.target-sound{font-size:13px;padding:8px 11px}}
 </style></head><body><div class="shell"><header class="top"><button class="brand" id="brand" aria-label="דף הבית"><svg viewBox="0 0 60 60" aria-hidden="true"><rect x="2" y="2" width="56" height="56" rx="18" fill="#237e68"/><path d="M30 8 36 22 51 23 40 33 43 48 30 40 17 48 20 33 9 23 24 22Z" fill="#ffd477"/><circle cx="26" cy="29" r="2.2" fill="#3f5131"/><circle cx="34" cy="29" r="2.2" fill="#3f5131"/><path d="M26 34q4 5 8 0" fill="none" stroke="#3f5131" stroke-width="2" stroke-linecap="round"/></svg><span>מסע הקסם<br>של הידע</span></button><div class="top-actions"><button class="chip" id="rewardsBtn" aria-label="הפרסים שלי"><span class="star">★</span><span id="stars">0</span></button><button class="chip" id="audioBtn" aria-label="הפעלת שמע">🔊</button><button class="chip" id="parentsBtn">⚙️ <span class="optional">אזור </span>הורים</button></div></header><main id="main"></main><footer class="foot">מסע הקסם של הידע · לומדים, מגלים וגדלים יחד · ללא פרסומות</footer></div><div id="toast" class="toast hidden" role="status"></div>
 <script>
 'use strict';
